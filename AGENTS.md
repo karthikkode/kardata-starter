@@ -1,1 +1,1 @@
-Read PROJECT.md in this folder and follow its customer research workflow. Start means begin or resume the interview. Never contact anyone or publish files.
+Read PROJECT.md in this folder and follow its workflow. Start means begin or resume the interview. Load the relevant skill from .agents/skills/<skill-name>/SKILL.md when needed. Use public pages and project files only. Never access accounts or devices, run external automation, contact anyone or publish files.

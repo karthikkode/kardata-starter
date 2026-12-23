@@ -13,7 +13,23 @@ Use Claude Code or Codex to look for consumer brands that could use your service
 
 To practise first, type **Use Practice.txt and explain which brand to approach.** The notices are fictional. No account outreach is part of this kit.
 
+## What can I ask?
+
+Type any of these in the project chat. The kit contains matching skills for Claude Code and Codex.
+
+| Ask in your own words | Skill | What you get |
+| --- | --- | --- |
+| Which customers would suit our warehouse? | customer-fit | A profile with clear reasons to pass |
+| Find new snack brands that need our services. | find-brands | Up to three matches with dated evidence, or a reason to keep looking |
+| Does this announcement mean they need a supplier? | check-opportunity | Two separate answers about demand and your ability to deliver |
+| What could we say to this buyer? | draft-intro | An unsent note for a verified opportunity or a missing fact to check |
+| We ruled out two brands. What should we change? | review-results | A proposed change to approve before the next search |
+
+If your app misses a skill, tell it to read PROJECT.md and the matching SKILL.md under .agents/skills or .claude/skills. Keep those folders when extracting the ZIP.
+
 ## Keep your records private
+
+Research uses public pages. Skip anything requiring an account. You decide whether to contact anyone yourself.
 
 Your chat provider's data settings and usage limits apply. Use public information and general criteria. Keep your working folder private. Git ignores `work/`, but sharing the whole folder or a ZIP of it could still expose your records. Never upload your working copy to a public repo.
 

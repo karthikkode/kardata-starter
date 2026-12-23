@@ -1,0 +1,12 @@
+Practice only. These are fictional brand notices and reserved example URLs. Use only this evidence. For this exercise, assume today is 2026-12-23. Return all three rows, including rejected ones, in the tracker format. Do not use them in a real search.
+
+My warehouse in Ohio stores shelf-stable snacks and labels cartons for recurring shipments to grocers. We cannot refrigerate food. Exclude work already awarded.
+
+1. Fictional Oat, 2026-12-21, https://oat.example/request
+We invite warehouse proposals through December 30 for weekly shipments of dry oat bars to Ohio grocery stores. We need Ohio storage and carton labeling.
+
+2. Fictional Pear, 2026-12-19, https://pear.example/news
+Our shelf-stable pear chips are launching in Ohio grocery stores in January.
+
+3. Fictional Dip, 2026-12-22, https://dip.example/bids
+We need an Ohio warehouse for weekly deliveries to grocery stores. Proposals are open through December 30. Every shipment requires refrigeration.
